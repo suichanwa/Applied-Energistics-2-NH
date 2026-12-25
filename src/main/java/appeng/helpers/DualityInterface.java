@@ -1478,6 +1478,7 @@ public class DualityInterface implements IGridTickable, IStorageMonitorable, IIn
         return (InsertionMode) cm.getSetting(Settings.INSERTION_MODE);
     }
 
+    @Override
     public boolean isFakeCraftingMode() {
         return this.getInstalledUpgrades(Upgrades.FAKE_CRAFTING) != 0;
     }
